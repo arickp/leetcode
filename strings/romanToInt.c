@@ -57,7 +57,8 @@ int romanToInt(char *s) {
 
 /** 
   * Helper function for `romanToInt` that returns decimal value of a single Roman numeral. 
-  * Case insensitive, but if the value is not a valid Roman numeral, the program prints an error message and exits.
+  * Case insensitive.
+  * If value is not a valid Roman numeral, returns 0
   */
 static int romanCharToInt(char c) {
     switch (toupper(c)) {
